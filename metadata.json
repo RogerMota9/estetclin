@@ -1,0 +1,6 @@
+{
+  "name": "EstetClin Eliene Costa",
+  "description": "Clínica de Estética Avançada em São Gonçalo do Amarante/RN. Harmonização corporal e facial, injetáveis, pós-operatório e spa urbano.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
